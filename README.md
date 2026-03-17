@@ -1,0 +1,2 @@
+# EmergentesII_Mayk_Andru_Tintaya_Gutierrez
+Apuntes de Python
